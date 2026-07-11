@@ -3,12 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\prade\\Unity\\Rocket Flash\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{DC00E26E-D959-F90D-B422-3451B1248433}|Assembly-CSharp.csproj|C:\\Users\\prade\\Unity\\Rocket Flash\\assets\\scripts\\player\\rocketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DC00E26E-D959-F90D-B422-3451B1248433}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player\\rocketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DC00E26E-D959-F90D-B422-3451B1248433}|Assembly-CSharp.csproj|C:\\Users\\prade\\Unity\\Rocket Flash\\assets\\scripts\\camera\\camerafollow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC00E26E-D959-F90D-B422-3451B1248433}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\camera\\camerafollow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DC00E26E-D959-F90D-B422-3451B1248433}|Assembly-CSharp.csproj|c:\\users\\prade\\unity\\rocket flash\\assets\\scripts\\camera\\camerafollow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DC00E26E-D959-F90D-B422-3451B1248433}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\camera\\camerafollow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DC00E26E-D959-F90D-B422-3451B1248433}|Assembly-CSharp.csproj|c:\\users\\prade\\unity\\rocket flash\\assets\\scripts\\player\\playercollision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC00E26E-D959-F90D-B422-3451B1248433}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player\\playercollision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC00E26E-D959-F90D-B422-3451B1248433}|Assembly-CSharp.csproj|C:\\Users\\prade\\Unity\\Rocket Flash\\assets\\scripts\\player\\rocketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC00E26E-D959-F90D-B422-3451B1248433}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player\\rocketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{DC00E26E-D959-F90D-B422-3451B1248433}|Assembly-CSharp.csproj|C:\\Users\\prade\\Unity\\Rocket Flash\\assets\\input\\playercontrols.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -30,7 +34,20 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
+              "Title": "PlayerCollision.cs",
+              "DocumentMoniker": "C:\\Users\\prade\\Unity\\Rocket Flash\\Assets\\Scripts\\Player\\PlayerCollision.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player\\PlayerCollision.cs",
+              "ToolTip": "C:\\Users\\prade\\Unity\\Rocket Flash\\Assets\\Scripts\\Player\\PlayerCollision.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player\\PlayerCollision.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T17:35:07.453Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "PlayerControls.cs",
               "DocumentMoniker": "C:\\Users\\prade\\Unity\\Rocket Flash\\Assets\\Input\\PlayerControls.cs",
               "RelativeDocumentMoniker": "Assets\\Input\\PlayerControls.cs",
@@ -42,33 +59,32 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "CameraFollow.cs",
               "DocumentMoniker": "C:\\Users\\prade\\Unity\\Rocket Flash\\Assets\\Scripts\\Camera\\CameraFollow.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Camera\\CameraFollow.cs",
               "ToolTip": "C:\\Users\\prade\\Unity\\Rocket Flash\\Assets\\Scripts\\Camera\\CameraFollow.cs",
               "RelativeToolTip": "Assets\\Scripts\\Camera\\CameraFollow.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAdAAAAAAAAAA==",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAwwCUAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-07-10T18:34:24.443Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "RocketController.cs",
               "DocumentMoniker": "C:\\Users\\prade\\Unity\\Rocket Flash\\Assets\\Scripts\\Player\\RocketController.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Player\\RocketController.cs",
               "ToolTip": "C:\\Users\\prade\\Unity\\Rocket Flash\\Assets\\Scripts\\Player\\RocketController.cs",
               "RelativeToolTip": "Assets\\Scripts\\Player\\RocketController.cs",
-              "ViewState": "AgIAAEwAAAAAAAAAAADwv1gAAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAswE4AAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-10T17:49:46.243Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-10T17:49:46.243Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "Lit.shader",
               "DocumentMoniker": "C:\\Users\\prade\\Unity\\Rocket Flash\\Library\\PackageCache\\com.unity.render-pipelines.universal@dcd8a2aecf3e\\Shaders\\Lit.shader",
               "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.render-pipelines.universal@dcd8a2aecf3e\\Shaders\\Lit.shader",

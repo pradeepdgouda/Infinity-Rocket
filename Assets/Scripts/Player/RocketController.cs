@@ -22,6 +22,8 @@ public class RocketController : MonoBehaviour
     [SerializeField]
     private float tiltSpeed = 6f;
 
+    private float currentHorizontalVelocity;
+
     private void Awake()
     {
         controls = new PlayerControls();
@@ -64,9 +66,19 @@ public class RocketController : MonoBehaviour
     {
         Vector3 position = transform.position;
 
-        position.x += moveInput.x * horizontalSpeed * Time.deltaTime;
+        float targetVelocity = moveInput.x * horizontalSpeed;
 
-        position.x = Mathf.Clamp(position.x, -horizontalLimit, horizontalLimit);
+        currentHorizontalVelocity = Mathf.Lerp(
+            currentHorizontalVelocity,
+            targetVelocity,
+            8f * Time.deltaTime);
+
+        position.x += currentHorizontalVelocity * Time.deltaTime;
+
+        position.x = Mathf.Clamp(
+            position.x,
+            -horizontalLimit,
+            horizontalLimit);
 
         transform.position = position;
     }
